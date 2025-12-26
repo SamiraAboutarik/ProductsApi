@@ -1,13 +1,306 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+:root {
+  --violet-dark: #4b0082;
+  --violet-medium: #310426;
+  --violet-light: #d8c4f2;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  background-color: var(--violet-light);
+}
+
+.sidebar {
+  background-color: var(--violet-medium);
+  color: white;
+  min-height: 30vh;
+}
+.text-violet {
+  color: #4b0082;
+}
+
+/* Dégradé violet */
+:root {
+  --violet-dark: #4b1fa6;
+  --violet-main: #6f42c1;
+  --violet-light: #9d7be8;
+}
+
+/* Card */
+.product-form-card {
+  max-width: 600px;
+  margin: auto;
+  padding: 2rem;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #ffffff, #f6f2ff);
+  box-shadow: 0 10px 30px rgba(111, 66, 193, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-form-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(111, 66, 193, 0.35);
+}
+
+/* Title */
+.form-title {
+  color: var(--violet-dark);
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* Inputs focus */
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--violet-main);
+  box-shadow: 0 0 0 0.2rem rgba(111, 66, 193, 0.25);
+}
+
+/* Buttons */
+.btn-violet {
+  background: linear-gradient(
+    135deg,
+    var(--violet-main),
+    var(--violet-light)
+  );
+  color: white;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn-violet:hover {
+  background: linear-gradient(
+    135deg,
+    var(--violet-dark),
+    var(--violet-main)
+  );
+  box-shadow: 0 6px 20px rgba(111, 66, 193, 0.5);
+  transform: translateY(-2px);
+}
+
+.btn-outline-violet {
+  border: 2px solid var(--violet-main);
+  color: var(--violet-main);
+  border-radius: 10px;
+  padding: 0.6rem 1.4rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-violet:hover {
+  background: var(--violet-main);
+  color: white;
+  box-shadow: 0 4px 14px rgba(111, 66, 193, 0.4);
+}
+.text-violet { color: #6f42c1; }
+
+/* Sidebar card avec shadow et arrondi */
+.sidebar {
+  border-radius: 8px;
+  transition: box-shadow 0.2s;
+}
+
+.sidebar:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Inputs et selects */
+.form-control, .form-select {
+  border: 1px solid #6f42c1;
+  border-radius: 5px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #5936a3;
+  box-shadow: 0 0 0 0.2rem rgba(111, 66, 193, 0.25);
+  outline: none;
+}
+.product-item {
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.product-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-item h5 {
+  color: #6f42c1;
+  margin-bottom: 0.5rem;
+}
+
+.product-item p {
+  margin-bottom: 0.5rem;
+}
+.product-item-card {
+  background: linear-gradient(145deg, #e8f0ff, #ffffff);
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  padding: 20px 25px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.product-item-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.18);
+}
+
+.product-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 8px;
+}
+
+.product-meta {
+  font-size: 0.95rem;
+  color: #3b82f6;
+  margin-bottom: 10px;
+}
+
+.product-desc {
+  font-size: 0.95rem;
+  color: #1e293b;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.product-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Buttons */
+.btn {
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-danger-sm {
+  background: #ef4444;
+  color: #ffffff;
+  border: none;
+}
+
+.btn-danger-sm:hover {
+  background: #dc2626;
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+  transform: translateY(-2px);
+}
+
+.btn-warning-sm {
+  background: #facc15;
+  color: #1e1e1e;
+  border: none;
+}
+
+.btn-warning-sm:hover {
+  background: #eab308;
+  box-shadow: 0 4px 12px rgba(234, 179, 8, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .product-item-card {
+    padding: 15px 20px;
+  }
+
+  .product-name {
+    font-size: 1.1rem;
+  }
+
+  .product-meta,
+  .product-desc {
+    font-size: 0.9rem;
+  }
+
+  .product-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+.search-filter-card {
+  background: linear-gradient(135deg, #e0f4ff, #ffffff);
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  padding: 25px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.search-filter-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18);
+}
+
+.filter-title {
+  color: #1e3a8a;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.price-title {
+  color: #1e3a8a;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 15px 0 8px 0;
+}
+
+.filter-input,
+.filter-select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #cfd8e3;
+  background: #f7faff;
+  color: #1e293b;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.filter-input::placeholder {
+  color: #6b7280;
+}
+
+.filter-input:hover,
+.filter-select:hover,
+.filter-input:focus,
+.filter-select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.3);
+  outline: none;
+  transform: translateY(-1px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .search-filter-card {
+    padding: 20px;
+  }
+
+  .filter-title {
+    font-size: 1.1rem;
+  }
+
+  .price-title {
+    font-size: 0.95rem;
+  }
+
+  .filter-input,
+  .filter-select {
+    font-size: 0.9rem;
+  }
 }
